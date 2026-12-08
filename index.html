@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Design Partner Brief</title>
-<meta name="description" content="תדריך ל-Design Partner: מה באמת שבור ברכש האופנה בישראל 2025–2026, האתגרים ברשת Mid-Market, 5 Use Cases ממוקדים ומסלול פיילוט של 4 שבועות.">
+<title>מחקר עומק: רכש אופנה</title>
+<meta name="description" content="מחקר עומק על רכש וקניינות בקמעונאות האופנה בישראל 2025–2026: מה מצאנו, מה קורה ברשת Mid-Market, חמישה כיווני פתרון אפשריים ועקרונות יישום.">
 <meta name="color-scheme" content="light">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -314,7 +314,7 @@ table.compare{width:100%;border-collapse:collapse;min-width:720px;font-size:15.5
   .ba .h.a{display:none}
   .ba .c.a{border-inline-start:0;border-top:0;padding-top:0;background:var(--paper)}
   .ba .c.b{border-top:1px solid var(--line)}
-  .ba .h.b::after{content:" ← עם הסוכן";color:var(--sol-deep)}
+  .ba .h.b::after{content:" ← עם סוכן AI";color:var(--sol-deep)}
 }
 
 .how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:st}
@@ -400,47 +400,16 @@ table.mt{width:100%;border-collapse:collapse;font-size:14px;min-width:460px;back
 .secure b{font-family:var(--head);color:var(--ink)}
 .secure span::before{content:"✓";color:var(--sol);font-weight:800;margin-inline-end:7px}
 
-.pilot{margin-top:40px;padding:32px 32px 28px}
-.pilot-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px 24px}
-.pilot-head h3{font-size:clamp(22px,2.6vw,28px);font-weight:800}
-.pilot-head p{color:var(--ink-2);font-size:16px;margin-top:6px;max-width:62ch}
-.picker{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px;align-items:center}
-.picker .lbl{font-family:var(--head);font-weight:700;font-size:14px;color:var(--muted);margin-inline-end:6px}
-.pick{all:unset;cursor:pointer;font-family:var(--head);font-weight:600;font-size:14px;padding:7px 14px;border-radius:999px;border:1px solid var(--line-2);background:var(--paper);transition:background .2s,color .2s,border-color .2s}
-.pick:hover{border-color:var(--sol)}
-.pick:focus-visible{outline:2px solid var(--sol);outline-offset:2px}
-.pick[aria-pressed="true"]{background:var(--sol);border-color:var(--sol);color:#fff}
-.weeks{display:grid;grid-template-columns:1fr 2fr 1fr;gap:12px;margin-top:20px}
-.wk{border-radius:var(--r-sm);padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);background:var(--paper-2);position:relative}
-.wk .when{font-family:var(--head);font-weight:800;font-size:13px;letter-spacing:.04em;color:var(--muted)}
-.wk h4{font-size:18px;font-weight:800}
-.wk p{font-size:15px;color:var(--ink-2);line-height:1.55}
-.wk .spec{font-size:14.5px;line-height:1.5;padding:10px 12px;border-radius:8px;background:var(--paper);border:1px dashed var(--line-2);color:var(--ink)}
-.wk .spec b{font-family:var(--head);font-size:12px;color:var(--sol);display:block;margin-bottom:2px;letter-spacing:.03em}
-.wk.w4{background:var(--sol);border-color:var(--sol);color:#fff}
-.wk.w4 .when{color:#CFE5D8}.wk.w4 h4{color:#fff}.wk.w4 p{color:#E3F0E8}
-.wk.w4 .spec{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.35);color:#fff}
-.wk.w4 .spec b{color:#CFE5D8}
-.track{display:grid;grid-template-columns:1fr 2fr 1fr;gap:12px;margin-top:10px}
-.track i{height:6px;border-radius:3px;background:var(--line)}
-.track i:nth-child(2){background:linear-gradient(90deg,var(--sol-100),var(--sol))}
-.track i:nth-child(3){background:var(--sol-deep)}
-@media (max-width:860px){.weeks,.track{grid-template-columns:1fr}.track{display:none}}
-
-.give{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
-.give .mini{padding:20px 22px}
-.give .mini h5{font-size:15px}
-.give .mini li{font-size:15.5px}
-@media (max-width:760px){.give{grid-template-columns:1fr}}
-
-.closing{margin:70px 0 0;padding:52px 40px;border-radius:20px;background:var(--ink);color:#F3EEE6;display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center}
-.closing h2{color:#fff;font-size:clamp(26px,3.4vw,40px);font-weight:800;letter-spacing:-.02em}
-.closing p{margin-top:14px;font-size:17.5px;color:#D9D2C7;max-width:56ch}
-.closing .sel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);padding:20px 22px;display:flex;flex-direction:column;gap:6px}
-.closing .sel small{font-family:var(--head);font-weight:700;font-size:12.5px;color:#C9E3D5;letter-spacing:.04em}
-.closing .sel b{font-family:var(--head);font-size:20px;color:#fff;line-height:1.3}
-.closing .sel span{font-size:14.5px;color:#BDB5A9}
-@media (max-width:820px){.closing{grid-template-columns:1fr;padding:36px 22px}}
+.closing{margin:56px 0 0;padding:48px 40px;border-radius:20px;background:var(--ink);color:#F3EEE6;display:grid;grid-template-columns:.85fr 1.15fr;gap:34px 44px;align-items:start}
+.closing .cl-k{font-family:var(--head);font-weight:700;font-size:13px;color:#C9E3D5;letter-spacing:.04em}
+.closing h2{color:#fff;font-size:clamp(26px,3.2vw,38px);font-weight:800;letter-spacing:-.02em;margin-top:10px}
+.closing .cl-intro p{margin-top:14px;font-size:16.5px;color:#D9D2C7;max-width:46ch;line-height:1.7}
+.qs{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:q}
+.qs li{counter-increment:q;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;padding:16px 18px;border-radius:var(--r-sm);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.qs li::before{content:counter(q);grid-row:span 2;font-family:var(--head);font-weight:900;font-size:22px;line-height:1.1;color:#C9E3D5;min-width:18px}
+.qs b{font-family:var(--head);font-weight:700;font-size:13px;color:#C9E3D5;letter-spacing:.03em}
+.qs span{font-size:16px;line-height:1.55;color:#F3EEE6}
+@media (max-width:860px){.closing{grid-template-columns:1fr;padding:34px 20px}}
 
 footer{padding:40px 0 60px;font-size:13.5px;color:var(--muted);line-height:1.65}
 footer .wrap{display:grid;gap:8px;border-top:1px solid var(--line);padding-top:24px}
@@ -451,7 +420,7 @@ footer b{color:var(--ink-2);font-family:var(--head)}
   @page{size:A4;margin:14mm 12mm}
   html{scroll-behavior:auto}
   body{background:#fff;font-size:11.5pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .topbar,.hero-cta,.uc-top .btn,.picker,.no-print,.stage .uc{display:none!important}
+  .topbar,.hero-cta,.no-print,.stage .uc{display:none!important}
   .wrap{max-width:none;padding:0}
   .hero{padding:0 0 10px}
   section.part{padding:26px 0 0}
@@ -462,9 +431,10 @@ footer b{color:var(--ink-2);font-family:var(--head)}
   .uc-tab[aria-selected="true"]{border-color:var(--line);box-shadow:none}
   .uc-tab[aria-selected="true"]::after{display:none}
   .uc-tab[aria-selected="true"] .bar{background:var(--line)}
-  .force,.pf,.panel,.stage,.step,.demo,.mini,.pr,.wk,.quote,.stat,.box,.ba,.cluster,.life{break-inside:avoid}
+  .force,.pf,.panel,.stage,.step,.demo,.mini,.pr,.quote,.stat,.box,.ba,.cluster,.life{break-inside:avoid}
   #part4{break-before:page}
   .closing{break-inside:avoid;margin-top:24px}
+  .qs li{break-inside:avoid}
   .compare-wrap,.tbl-wrap{overflow:visible}
   table.compare{min-width:0}
 }
@@ -475,12 +445,12 @@ footer b{color:var(--ink-2);font-family:var(--head)}
 
 <header class="topbar no-print">
   <div class="wrap">
-    <a class="brand" href="#top"><span class="brand-mark">RO</span>RetailOps AI <small>· Design Partner Brief</small></a>
+    <a class="brand" href="#top">מחקר עומק <small>· רכש אופנה בישראל</small></a>
     <nav class="toc" aria-label="ניווט בעמוד">
-      <a href="#part1">מה שבור</a>
-      <a href="#part2">הפרופיל שלכם</a>
-      <a href="#part3"><span class="ltr">5 Use Cases</span></a>
-      <a href="#part4">מסלול 4 שבועות</a>
+      <a href="#part1">תמונת שוק</a>
+      <a href="#part2">פרופיל רשת אופנה</a>
+      <a href="#part3">מה אפשר לעשות</a>
+      <a href="#part4">עקרונות יישום</a>
     </nav>
   </div>
 </header>
@@ -489,14 +459,14 @@ footer b{color:var(--ink-2);font-family:var(--head)}
 <!-- ═════════ HERO ═════════ -->
 <section class="hero">
   <div class="wrap">
-    <div class="eyebrow"><span class="dot"></span>Design Partner Brief · רכש וקניינות באופנה · דצמבר 2026</div>
+    <div class="eyebrow"><span class="dot"></span>מחקר עומק · רכש וקניינות בקמעונאות אופנה · מה מצאנו ומה אפשר לעשות</div>
     <h1>הרווח הגולמי לא נעלם בחנות. <em>הוא דולף בין המייל, הוואטסאפ וה-ERP.</em></h1>
-    <p class="sub">אנחנו בונים סוכני AI לתפעול רכש בקמעונאות אופנה בישראל. <strong>לא עוד ERP ולא עוד דשבורד</strong> — אלא 5 תרחישים ממוקדים, עם ROI שנמדד בשקלים, שעובדים בתוך הכלים שהקניינות, מתאמי היבוא והמפעלים שלכם כבר משתמשים בהם היום.</p>
+    <p class="sub">סיכום מחקר עומק על עולם הרכש והקניינות בקמעונאות האופנה בישראל (<span class="ltr">2025–2026</span>): <strong>אילו כשלים באמת לא נפתרו היום</strong>, מה קורה בפועל ברשתות כמו קרייזי ליין, ואילו כיווני פתרון מבוססי AI יכולים לייצר ערך אמיתי.</p>
     <div class="hero-cta">
-      <a class="btn btn-dark" href="#part3">5 ה-Use Cases ←</a>
-      <a class="btn btn-ghost" href="#part4">מסלול פיילוט של 4 שבועות</a>
+      <a class="btn btn-dark" href="#part1">לממצאי המחקר ←</a>
+      <a class="btn btn-ghost" href="#part3">לכיווני הפתרון</a>
     </div>
-    <div class="hero-meta"><span>זמן קריאה: כ-8 דקות</span><span>מיועד ל: COO, סמנכ"ל שרשרת אספקה, ראש מחלקת קניינות</span><span>מטרה: לבחור Use Case אחד לפיילוט</span></div>
+    <div class="hero-meta"><span>מחקר עומק</span><span>דצמבר 2026</span><span>זמן קריאה: <span class="ltr">6–8</span> דקות</span><span>מבוסס מקורות פומביים וניתוח ענפי</span></div>
 
     <div class="stats" role="list">
       <div class="stat" role="listitem">
@@ -526,8 +496,8 @@ footer b{color:var(--ink-2);font-family:var(--head)}
     </div>
 
     <div class="thesis">
-      <div class="tag">המסקנה שלנו</div>
-      <p>הבעיה אינה מחסור באלגוריתמים. <strong>המידע הקריטי חי בפורמטים שאף מערכת לא קוראת</strong> — PDF מהמפעל, הודעה קולית ממנהלת סניף, אקסל של הקניינית, צ'אט ב-WeChat. שם אנחנו מתחילים, ומשם מחזירים כסף לשורת הרווח.</p>
+      <div class="tag">המסקנה המרכזית מהמחקר</div>
+      <p>הבעיה אינה מחסור באלגוריתמים. <strong>המידע הקריטי חי בפורמטים שאף מערכת לא קוראת</strong> — PDF מהמפעל, הודעה קולית ממנהלת סניף, אקסל של הקניינית, צ'אט ב-WeChat. שם נמצא הפער הגדול ביותר — ושם גם ההזדמנות המשמעותית ביותר להחזיר כסף לשורת הרווח.</p>
     </div>
   </div>
 </section>
@@ -537,7 +507,7 @@ footer b{color:var(--ink-2);font-family:var(--head)}
   <div class="wrap">
     <div class="part-head">
       <div class="part-no">01</div>
-      <div class="kicker">חלק 1 · השוק</div>
+      <div class="kicker">חלק 1 · תמונת שוק</div>
       <h2>מה באמת שבור ברכש האופנה בישראל (<span class="ltr">2025–2026</span>)</h2>
     </div>
     <p class="lead">ארבעה כוחות שפועלים במקביל ומכווצים את המרווח עוד לפני שהבגד מגיע למדף. אף אחד מהם לא נפתר בדשבורד.</p>
@@ -593,7 +563,7 @@ footer b{color:var(--ink-2);font-family:var(--head)}
             <th>היכולת הנדרשת</th>
             <th>כלי תכנון ומלאי<small>Onebeat · Nextail · Toolio</small></th>
             <th>סוכני Post-PO גלובליים<small>Evolinq · Speya</small></th>
-            <th class="us">הגישה שלנו<small>Embedded Agents, ישראל</small></th>
+            <th class="us">הפער הפתוח בשוק<small>שכבת AI תפעולית</small></th>
           </tr>
         </thead>
         <tbody>
@@ -612,7 +582,7 @@ footer b{color:var(--ink-2);font-family:var(--head)}
           <tr><th>Priority / Comax + לוח חגים עברי</th>
             <td><div class="lv half"><i></i><span>פרויקט אינטגרציה; חגים כ"אירוע" ידני</span></div></td>
             <td><div class="lv none"><i></i><span>ללא לוקליזציה ישראלית</span></div></td>
-            <td class="us"><div class="lv full"><i></i><span>מובנה מהיום הראשון</span></div></td></tr>
+            <td class="us"><div class="lv full"><i></i><span>לוקליזציה מובנית: ERP מקומי ולוח עברי</span></div></td></tr>
           <tr><th>מכס, תקינה ותוויות בעברית</th>
             <td><div class="lv none"><i></i><span>לא בתחום</span></div></td>
             <td><div class="lv none"><i></i><span>לא מכירים את הרגולציה המקומית</span></div></td>
@@ -624,12 +594,12 @@ footer b{color:var(--ink-2);font-family:var(--head)}
           <tr><th>זמן ועלות עד ערך ראשון</th>
             <td><div class="lv half"><i></i><span>חודשים, תקציב Enterprise</span></div></td>
             <td><div class="lv half"><i></i><span>אונבורדינג מרחוק</span></div></td>
-            <td class="us"><div class="lv full"><i></i><span>פיילוט של 4 שבועות, Read-Only</span></div></td></tr>
+            <td class="us"><div class="lv full"><i></i><span>שבועות, על הדאטה הקיים ובגישת Read-Only</span></div></td></tr>
         </tbody>
       </table>
     </div>
     <div class="legend"><span class="lv full"><i></i>מכוסה היטב</span><span class="lv half"><i></i>חלקי / בתנאים</span><span class="lv none"><i></i>לא מכוסה</span></div>
-    <p class="note">Onebeat, Nextail ו-Toolio הם כלים חזקים לאופטימיזציית מלאי ו-OTB — ואנחנו <strong>משלימים</strong> אותם, לא מחליפים. הפער שאנחנו מכוונים אליו הוא "האמצע המבולגן": מסמכים, ספקים, ערוצים לא מובנים, ודאטה שעוד לא נקי מספיק בשביל אף מודל.</p>
+    <p class="note">Onebeat, Nextail ו-Toolio הם כלים חזקים לאופטימיזציית מלאי ו-OTB, ושכבה תפעולית כזו צריכה <strong>להשלים</strong> אותם — לא להחליף. העמודה הירוקה אינה מוצר קיים אלא תיאור של הפער: "האמצע המבולגן" של מסמכים, ספקים, ערוצים לא מובנים ודאטה שעוד לא נקי מספיק בשביל אף מודל — שאף אחד מהכלים הקיימים לא מכסה עבור רשת Mid-Market ישראלית.</p>
 
     <div class="quotes">
       <div class="quote"><q>"מפעלים לא נכנסים לפורטלים."</q><p>התקשורת האמיתית עם מפעל בגואנגג'ו או בטירופור קורית ב-WhatsApp, ב-WeChat וב-PDF. כל מערכת שמחייבת ספק להתחבר לפורטל — נשארת ריקה.</p></div>
@@ -643,7 +613,7 @@ footer b{color:var(--ink-2);font-family:var(--head)}
   <div class="wrap">
     <div class="part-head">
       <div class="part-no">02</div>
-      <div class="kicker">חלק 2 · הפרופיל</div>
+      <div class="kicker">חלק 2 · פרופיל רשת אופנה</div>
       <h2>האתגרים הספציפיים ברשת כמו קרייזי ליין</h2>
     </div>
     <p class="lead">לא רשת ענק עם מחלקת Data, ולא בוטיק. רשת ותיקה עם המורכבות של רשת גדולה — ועם צוות תפעול רזה של רשת בינונית.</p>
@@ -655,7 +625,7 @@ footer b{color:var(--ink-2);font-family:var(--head)}
       <div class="card pf"><span class="v">לוצ'י</span><span class="k">מותג-בת</span><p>קהל, גזרות ועקומת מידות שונים — באותה שרשרת אספקה.</p></div>
       <div class="card pf"><span class="v">VIP</span><span class="k">מועדון לקוחות</span><p>לקוחות נאמנות שמצפות למידה שלהן ולקולקציה בזמן לחג.</p></div>
     </div>
-    <p class="caveat">* הפרופיל מבוסס על מידע ציבורי ועל רשתות דומות בשוק. נשמח לדייק אותו איתכם בשיחה הראשונה.</p>
+    <p class="caveat">* הפרופיל מבוסס על מידע ציבורי ועל רשתות דומות בשוק, ועשוי שלא לשקף במדויק את המצב בפועל ברשת עצמה.</p>
 
     <div class="p2grid">
       <div class="card panel">
@@ -705,7 +675,7 @@ footer b{color:var(--ink-2);font-family:var(--head)}
 
     <div class="card life">
       <div class="life-head">
-        <div><h3>מפת מחזור הקניינות: איפה הכסף והזמן דולפים</h3><p style="color:var(--ink-2);font-size:15.5px;margin-top:4px">חמישה שלבים, חמש נקודות דליפה — ו-Use Case ממוקד לכל אחת.</p></div>
+        <div><h3>מפת מחזור הקניינות: איפה הכסף והזמן דולפים</h3><p style="color:var(--ink-2);font-size:15.5px;margin-top:4px">חמישה שלבים, חמש נקודות דליפה — וכיוון פתרון אפשרי לכל אחת.</p></div>
         <div class="legend2"><span><b class="lg-m">₪</b>דליפת כסף</span><span><b class="lg-t">זמן</b>דליפת זמן</span></div>
       </div>
       <div class="flow">
@@ -714,7 +684,7 @@ footer b{color:var(--ink-2);font-family:var(--head)}
           <div class="body">
             <div class="leak"><b class="m">₪</b>עקומת מידות שגויה — עד 20% מהרווח</div>
             <div class="leak"><b class="t">זמן</b>ימים של VLOOKUP כדי לתחקר עונה קודמת</div>
-            <button class="uc" type="button" data-go="1">Use Case 1 ←</button>
+            <button class="uc" type="button" data-go="1">כיוון 1 ←</button>
           </div>
         </div>
         <div class="arrow" aria-hidden="true"><span>←</span></div>
@@ -723,7 +693,7 @@ footer b{color:var(--ink-2);font-family:var(--head)}
           <div class="body">
             <div class="leak"><b class="m">₪</b>בחירת ספק לפי FOB ולא לפי עלות נחתת</div>
             <div class="leak"><b class="m">₪</b>עלות המימון של מקדמות ו-LC נעלמת</div>
-            <button class="uc" type="button" data-go="2">Use Case 2 ←</button>
+            <button class="uc" type="button" data-go="2">כיוון 2 ←</button>
           </div>
         </div>
         <div class="arrow" aria-hidden="true"><span>←</span></div>
@@ -732,7 +702,7 @@ footer b{color:var(--ink-2);font-family:var(--head)}
           <div class="body">
             <div class="leak"><b class="t">זמן</b><span class="ltr">15–20</span> שעות בשבוע למתאם על רדיפה</div>
             <div class="leak"><b class="m">₪</b>איחור מתגלה מאוחר ← שילוח אווירי</div>
-            <button class="uc" type="button" data-go="3">Use Case 3 ←</button>
+            <button class="uc" type="button" data-go="3">כיוון 3 ←</button>
           </div>
         </div>
         <div class="arrow hot" aria-hidden="true"><span>←</span></div>
@@ -741,7 +711,7 @@ footer b{color:var(--ink-2);font-family:var(--head)}
           <div class="body">
             <div class="leak"><b class="m">₪</b>Invoice Mismatch ופערי מחיר שנבלעים</div>
             <div class="leak"><b class="m">₪</b>Demurrage בגלל 61/62 או תווית חסרה</div>
-            <button class="uc" type="button" data-go="4">Use Case 4 ←</button>
+            <button class="uc" type="button" data-go="4">כיוון 4 ←</button>
           </div>
         </div>
         <div class="arrow hot" aria-hidden="true"><span>←</span></div>
@@ -750,7 +720,7 @@ footer b{color:var(--ink-2);font-family:var(--head)}
           <div class="body">
             <div class="leak"><b class="t">זמן</b>תובנות גזרה ובד מתות בוואטסאפ</div>
             <div class="leak"><b class="m">₪</b>מידות שבורות ← Markdown מוקדם</div>
-            <button class="uc" type="button" data-go="5">Use Case 5 ←</button>
+            <button class="uc" type="button" data-go="5">כיוון 5 ←</button>
           </div>
         </div>
       </div>
@@ -764,12 +734,12 @@ footer b{color:var(--ink-2);font-family:var(--head)}
   <div class="wrap">
     <div class="part-head">
       <div class="part-no">03</div>
-      <div class="kicker">חלק 3 · הפתרונות</div>
-      <h2><span class="ltr">5 Use Cases</span> שאנחנו יכולים לפתור יחד</h2>
+      <div class="kicker">חלק 3 · מה אפשר לעשות</div>
+      <h2>מה אפשר לעשות: 5 כיווני פתרון אפשריים</h2>
     </div>
-    <p class="lead">מסודרים לפי מחזור הקניינות. כל אחד עומד בפני עצמו, וכל אחד ניתן להוכחה בפיילוט של 4 שבועות. <span class="no-print">לחצו על כרטיס כדי לראות לפני/אחרי, איך זה עובד, ודוגמה מוחשית.</span></p>
+    <p class="lead">מסודרים לפי מחזור הקניינות. כל כיוון עומד בפני עצמו ומתאר מה ניתן לבנות היום עם הטכנולוגיה הקיימת, איפה נמצא הערך — ומה נדרש כדי שזה יעבוד בשטח. <span class="no-print">לחצו על כרטיס כדי לראות לפני/אחרי, איך זה עובד, ודוגמה מוחשית.</span></p>
 
-    <div class="uc-tabs" role="tablist" aria-label="5 Use Cases">
+    <div class="uc-tabs" role="tablist" aria-label="5 כיווני פתרון">
       <button class="uc-tab" role="tab" id="tab-1" aria-controls="uc-1" aria-selected="true" data-uc="1">
         <span class="s"><b>01</b><span>לפני הקנייה</span></span>
         <span class="nm">מוח קנייה ויזואלי</span>
@@ -813,19 +783,18 @@ footer b{color:var(--ink-2);font-family:var(--head)}
       <article class="card uc-panel" role="tabpanel" id="uc-1" aria-labelledby="tab-1">
         <div class="uc-top">
           <div>
-            <span class="stage-chip">Use Case 1 · לפני הקנייה</span>
+            <span class="stage-chip">כיוון 1 · לפני הקנייה</span>
             <h3>מוח קנייה ויזואלי<span class="en-title ltr">Visual Attribute &amp; Buying Brain</span></h3>
             <p class="promise">לשאול את ההיסטוריה שאלה של קניינית — ולקבל תשובה של אנליסטית.</p>
           </div>
-          <button class="btn btn-sol" type="button" data-pick="1">לבחור לפיילוט ←</button>
         </div>
         <div class="ps">
           <div class="box pn"><h4>הכאב היום</h4><p>הקטלוג ב-ERP מלוכלך: אותו צבע רשום כ"בורדו", "יין" ו"אדום כהה"; אין תיוג שיטתי של גזרה, בד, שרוול או אורך. אפשר לשאול "כמה מכר מק"ט 22817" — אבל לא "מה עבד". וזו בדיוק סיבת הכישלון מס' 1 של פיילוטים של AI באופנה.</p></div>
-          <div class="box sl"><h4>הפתרון</h4><p>Vision-AI קורא את תמונות המוצר ואת האקסלים הקיימים ומתייג כל דגם במאפיינים אחידים — צבע מנורמל, גזרה, בד, שרוול, אורך וצווארון. על השכבה הנקייה הזו הקניינית שואלת שאלות בעברית, ומקבלת תשובה עם מספרים, פירוט לפי מידה ואזור, ומקור לכל נתון.</p></div>
+          <div class="box sl"><h4>כיוון הפתרון</h4><p>Vision-AI קורא את תמונות המוצר ואת האקסלים הקיימים ומתייג כל דגם במאפיינים אחידים — צבע מנורמל, גזרה, בד, שרוול, אורך וצווארון. על השכבה הנקייה הזו הקניינית שואלת שאלות בעברית, ומקבלת תשובה עם מספרים, פירוט לפי מידה ואזור, ומקור לכל נתון.</p></div>
         </div>
         <div class="sub-h">לפני ← אחרי</div>
         <div class="ba">
-          <div class="h b">היום</div><div class="h a">עם הסוכן</div>
+          <div class="h b">היום</div><div class="h a">עם סוכן AI</div>
           <div class="c b">תחקור עונה קודמת = יומיים של VLOOKUP</div><div class="c a">תשובה בדקות, לפי מידה, אזור וסניף</div>
           <div class="c b">החלטות על בסיס זיכרון ותחושת בטן</div><div class="c a">החלטות על בסיס היסטוריה מתויגת ושקופה</div>
           <div class="c b">מכירה נמוכה במידה = "אין ביקוש"</div><div class="c a">הבחנה בין "אין ביקוש" ל"לא היה מלאי" (ביקוש חסום)</div>
@@ -854,8 +823,8 @@ footer b{color:var(--ink-2);font-family:var(--head)}
             </div>
           </div>
           <div class="side-stack">
-            <div class="mini"><h5>מה נמדוד בפיילוט</h5><ul><li>% דגמים שתויגו אוטומטית ברמת דיוק מאושרת</li><li>זמן לתשובה על שאלת קנייה: ימים ← דקות</li><li>סטיית עקומת המידות מול המכירה בפועל</li></ul></div>
-            <div class="mini need"><h5>מה נצטרך מכם</h5><ul><li>ייצוא קטלוג ותמונות מוצר של עונה אחת</li><li>מכירות ומלאי לפי מידה × סניף (Read-Only)</li></ul></div>
+            <div class="mini"><h5>איפה הערך המרכזי</h5><ul><li>דיוק עקומת המידות — המנוף הישיר לאותם "עד 20% מהרווח"</li><li>זמן לתשובה על שאלת קנייה: ימים ← דקות</li><li>שכבת דאטה נקייה, שכל כיוון אחר נשען עליה</li></ul></div>
+            <div class="mini need"><h5>מה נדרש כדי שזה יעבוד בפועל</h5><ul><li>קטלוג ותמונות מוצר של עונה אחת לפחות</li><li>מכירות ומלאי ברמת מידה × סניף × שבוע, כולל ימי חוסר</li><li>קניינית שמאשרת את שפת התיוג בשלב הראשון</li></ul></div>
           </div>
         </div>
       </article>
@@ -864,19 +833,18 @@ footer b{color:var(--ink-2);font-family:var(--head)}
       <article class="card uc-panel" role="tabpanel" id="uc-2" aria-labelledby="tab-2">
         <div class="uc-top">
           <div>
-            <span class="stage-chip">Use Case 2 · סורסינג ומו"מ</span>
+            <span class="stage-chip">כיוון 2 · סורסינג ומו"מ</span>
             <h3>קניין-שותף לעלות נחתת אמיתית<span class="en-title ltr">Post-Turkey Quote &amp; True Landed-Cost Co-Buyer</span></h3>
             <p class="promise">לדעת איזה מפעל באמת הכי רווחי עד המרלו"ג — לא רק הכי זול ב-FOB.</p>
           </div>
-          <button class="btn btn-sol" type="button" data-pick="2">לבחור לפיילוט ←</button>
         </div>
         <div class="ps">
           <div class="box pn"><h4>הכאב היום</h4><p>הצעות מחיר ממפעלים חדשים בהודו, בסין ובאירופה מגיעות ב-PDF, בוואטסאפ ובאקסל — כל אחת בפורמט אחר: FOB מול CIF, דולר מול יורו, MOQ שונה, תנאי מקדמה ו-LC שונים. ההשוואה נעשית בראש של הקניין, ועלות המימון של Lead Time ארוך כמעט אף פעם לא נכנסת לחישוב.</p></div>
-          <div class="box sl"><h4>הפתרון</h4><p>הסוכן קורא את כל ההצעות, מנרמל אותן לטבלה אחת ומחשב — בקוד דטרמיניסטי, לא "בראש" של מודל שפה — <strong>True Landed Cost</strong>: מחיר מפעל + הובלה + מכס ועמילות + עלות מימון/LC לפי ה-Lead Time בפועל. כולל רגישות לשער החליפין ולתעריפי ההובלה.</p></div>
+          <div class="box sl"><h4>כיוון הפתרון</h4><p>הסוכן קורא את כל ההצעות, מנרמל אותן לטבלה אחת ומחשב — בקוד דטרמיניסטי, לא "בראש" של מודל שפה — <strong>True Landed Cost</strong>: מחיר מפעל + הובלה + מכס ועמילות + עלות מימון/LC לפי ה-Lead Time בפועל. כולל רגישות לשער החליפין ולתעריפי ההובלה.</p></div>
         </div>
         <div class="sub-h">לפני ← אחרי</div>
         <div class="ba">
-          <div class="h b">היום</div><div class="h a">עם הסוכן</div>
+          <div class="h b">היום</div><div class="h a">עם סוכן AI</div>
           <div class="c b">השוואה לפי מחיר FOB</div><div class="c a">השוואה לפי עלות נחתת מלאה ליחידה במרלו"ג</div>
           <div class="c b">הקלדה ידנית של הצעות לאקסל</div><div class="c a">קליטה אוטומטית מ-PDF, מייל ווואטסאפ</div>
           <div class="c b">עלות ההון של 150 יום "נעלמת"</div><div class="c a">עלות מימון ו-LC מחושבת לכל ספק</div>
@@ -906,8 +874,8 @@ footer b{color:var(--ink-2);font-family:var(--head)}
             <div class="insight">ספק ב' הכי זול ב-FOB — <b>ויקר ביותר עד המרלו"ג</b>. ספק ג' יקר ב-17% ב-FOB, אבל <b>זול ב-6.8% בעלות נחתת</b>, מגיע 90 יום מהר יותר ודורש פחות ממחצית ה-MOQ — כלומר פחות מלאי מת ופחות הון כלוא.</div>
           </div>
           <div class="side-stack">
-            <div class="mini"><h5>מה נמדוד בפיילוט</h5><ul><li>₪ ליחידה בין בחירה לפי FOB לבחירה לפי Landed</li><li>זמן השוואת הצעות: שעות ← דקות</li><li>% הצעות שנקלטו אוטומטית ללא הקלדה</li></ul></div>
-            <div class="mini need"><h5>מה נצטרך מכם</h5><ul><li><span class="ltr">5–10</span> הצעות מחיר אמיתיות מהעונה (PDF / אקסל / צילומי צ'אט)</li><li>הנחות ההובלה, המכס והמימון שלכם</li></ul></div>
+            <div class="mini"><h5>איפה הערך המרכזי</h5><ul><li>₪ ליחידה בכל החלטת ספק — בדיוק כשמחליפים ספקים אחרי טורקיה</li><li>חשיפת עלות ההון של Lead Time ארוך ו-MOQ גבוה</li><li>השוואת הצעות: שעות ← דקות</li></ul></div>
+            <div class="mini need"><h5>מה נדרש כדי שזה יעבוד בפועל</h5><ul><li>הנחות עבודה מוסכמות להובלה, מכס, מט"ח ועלות מימון</li><li>ארכיון הצעות מחיר אמיתיות (PDF / אקסל / צילומי צ'אט)</li><li>מקור אמת אחד ומעודכן לתעריפים ולשער</li></ul></div>
           </div>
         </div>
       </article>
@@ -916,19 +884,18 @@ footer b{color:var(--ink-2);font-family:var(--head)}
       <article class="card uc-panel" role="tabpanel" id="uc-3" aria-labelledby="tab-3">
         <div class="uc-top">
           <div>
-            <span class="stage-chip">Use Case 3 · במהלך הייצור</span>
+            <span class="stage-chip">כיוון 3 · במהלך הייצור</span>
             <h3>רודף הספקים<span class="en-title ltr">Autonomous PO Expediter</span></h3>
             <p class="promise">לגלות איחור של שבועיים — 6 שבועות לפני החג, ולא יומיים לפני.</p>
           </div>
-          <button class="btn btn-sol" type="button" data-pick="3">לבחור לפיילוט ←</button>
         </div>
         <div class="ps">
           <div class="box pn"><h4>הכאב היום</h4><p>מתאמי יבוא שורפים <span class="ltr">15–20</span> שעות בשבוע על רדיפה אחרי עשרות מפעלים: אישורי Lab-Dip, דוגמאות PP, תאריכי Ex-Factory. המידע מפוזר בין מייל, WhatsApp ו-WeChat, והאיחור מתגלה כשכבר מאוחר מדי — ונגמר בשילוח אווירי יקר או בחלון ראווה ריק בחג.</p></div>
-          <div class="box sl"><h4>הפתרון</h4><p>סוכן שעובד ישירות בערוצים של המפעל — WhatsApp, WeChat ומייל, באנגלית — <strong>בלי לבקש מאף ספק להיכנס לפורטל</strong>. הוא שואל לפי לוח אבני הדרך של כל PO, מבין תשובות חופשיות, מעדכן סטטוס, ומחשב מראש את ההשפעה על חלון המכירה של החג.</p></div>
+          <div class="box sl"><h4>כיוון הפתרון</h4><p>סוכן שעובד ישירות בערוצים של המפעל — WhatsApp, WeChat ומייל, באנגלית — <strong>בלי לבקש מאף ספק להיכנס לפורטל</strong>. הוא שואל לפי לוח אבני הדרך של כל PO, מבין תשובות חופשיות, מעדכן סטטוס, ומחשב מראש את ההשפעה על חלון המכירה של החג.</p></div>
         </div>
         <div class="sub-h">לפני ← אחרי</div>
         <div class="ba">
-          <div class="h b">היום</div><div class="h a">עם הסוכן</div>
+          <div class="h b">היום</div><div class="h a">עם סוכן AI</div>
           <div class="c b">המתאם שולח עשרות הודעות ביום, ידנית</div><div class="c a">הסוכן שולח, עוקב ומסכם; המתאם מטפל רק בחריגים</div>
           <div class="c b">סטטוס PO = "אני אבדוק ואחזור אליך"</div><div class="c a">סטטוס חי לכל PO ולכל אבן דרך</div>
           <div class="c b">איחור מתגלה יומיים לפני החג</div><div class="c a">התראה שבועות מראש, עם חלופות מתומחרות</div>
@@ -950,8 +917,8 @@ footer b{color:var(--ink-2);font-family:var(--head)}
             <div class="bubble b-alert"><span class="meta">התראה למתאמת היבוא · ממתין לאישור</span><strong>PO 4471 · איחור צפוי של 14 יום.</strong> ההזמנה מיועדת לקולקציית פסח 2027 ותגיע למרלו"ג כשבועיים לפני החג במקום ארבעה. אפשרויות: (א) 40% מהכמות באוויר — תוספת של כ-6.8 ₪ ליחידה; (ב) קיצור QC ביעד; (ג) הזזת הקמפיין בשבוע. <span style="color:var(--pain-deep);font-weight:700">איזו אפשרות לבצע?</span></div>
           </div>
           <div class="side-stack">
-            <div class="mini"><h5>מה נמדוד בפיילוט</h5><ul><li>שעות מתאם שנחסכו בשבוע</li><li>ימי התרעה מוקדמת ממוצעים על איחורים</li><li>% POs עם סטטוס עדכני משבוע אחרון</li><li>₪ שילוח אווירי שנמנע</li></ul></div>
-            <div class="mini need"><h5>מה נצטרך מכם</h5><ul><li>רשימת POs פתוחים לעונה אחת + אנשי קשר בספקים</li><li>בפיילוט: טיוטות בלבד — כל הודעה יוצאת באישור</li></ul></div>
+            <div class="mini"><h5>איפה הערך המרכזי</h5><ul><li>שעות מתאמים שמשתחררות מרדיפה ידנית</li><li>ימי התרעה מוקדמת על איחורים — לפני חלון החג</li><li>₪ שילוח אווירי שנמנע</li></ul></div>
+            <div class="mini need"><h5>מה נדרש כדי שזה יעבוד בפועל</h5><ul><li>POs פתוחים עם אבני דרך ברורות (Lab-Dip, PP, Ex-Factory)</li><li>ספקים שמוכנים לתקשורת מובנית בערוץ הקיים</li><li>שלב ראשון של טיוטות בלבד — כל הודעה יוצאת באישור אדם</li></ul></div>
           </div>
         </div>
       </article>
@@ -960,19 +927,18 @@ footer b{color:var(--ink-2);font-family:var(--head)}
       <article class="card uc-panel" role="tabpanel" id="uc-4" aria-labelledby="tab-4">
         <div class="uc-top">
           <div>
-            <span class="stage-chip">Use Case 4 · לפני העמסה ובנמל</span>
+            <span class="stage-chip">כיוון 4 · לפני העמסה ובנמל</span>
             <h3>מגן טרום-העמסה: מכס וחשבוניות<span class="en-title ltr">Tech-Pack → PO → Customs &amp; Invoice Guard</span></h3>
             <p class="promise">לעצור את הטעות כשהיא עוד במפעל — ולא כשהמכולה כבר עומדת באשדוד.</p>
           </div>
-          <button class="btn btn-sol" type="button" data-pick="4">לבחור לפיילוט ←</button>
         </div>
         <div class="ps">
           <div class="box pn"><h4>הכאב היום</h4><p>שינויי Tech Pack והחלפות חומר במפעל יוצרים Invoice Mismatch מול ה-PO ב-ERP, וכספים ורכש נתקעים בשבועות של בירורים. במקביל, סיווג מכס שגוי (61 מול 62), תווית הרכב בד בעברית שחסרה או בדיקת תקינה — עוצרים מכולות בחיפה ובאשדוד וצוברים Demurrage &amp; Detention.</p></div>
-          <div class="box sl"><h4>הפתרון</h4><p>ביקורת אוטומטית לפני העמסה (<span class="ltr">Pre-Shipment Audit</span>): הסוכן מצליב Packing List, Proforma Invoice וגרסת ה-Tech Pack האחרונה מול ה-PO ב-Priority / Comax — מחיר, כמות לפי מידה, הרכב בד, פרק מכס ותוויות — ומחזיר רשימת חריגות מתומחרת <strong>לפני שהמכולה עולה לאונייה</strong>.</p></div>
+          <div class="box sl"><h4>כיוון הפתרון</h4><p>ביקורת אוטומטית לפני העמסה (<span class="ltr">Pre-Shipment Audit</span>): הסוכן מצליב Packing List, Proforma Invoice וגרסת ה-Tech Pack האחרונה מול ה-PO ב-Priority / Comax — מחיר, כמות לפי מידה, הרכב בד, פרק מכס ותוויות — ומחזיר רשימת חריגות מתומחרת <strong>לפני שהמכולה עולה לאונייה</strong>.</p></div>
         </div>
         <div class="sub-h">לפני ← אחרי</div>
         <div class="ba">
-          <div class="h b">היום</div><div class="h a">עם הסוכן</div>
+          <div class="h b">היום</div><div class="h a">עם סוכן AI</div>
           <div class="c b">החריגה מתגלה בחשבונית — אחרי התשלום</div><div class="c a">החריגה מתגלה לפני העמסה, כשעוד יש מנוף מול הספק</div>
           <div class="c b">בדיקה מדגמית וידנית של מסמכים</div><div class="c a">100% מהשורות נבדקות אוטומטית</div>
           <div class="c b">מכולה נעצרת בנמל — ואז מבררים למה</div><div class="c a">סיווג ותוויות מאומתים מראש</div>
@@ -1005,8 +971,8 @@ footer b{color:var(--ink-2);font-family:var(--head)}
             <div class="insight"><b>5 ממצאים נעצרו לפני העמסה.</b> החלפת החומר משנה גם את התווית וגם, ייתכן, את פרק המכס — בדיוק השילוב שעוצר מכולה בנמל. טיוטת פנייה לספק מוכנה לאישורך.</div>
           </div>
           <div class="side-stack">
-            <div class="mini"><h5>מה נמדוד בפיילוט</h5><ul><li>מספר החריגות שנתפסו לפני העמסה</li><li>₪ פערי מחיר ו-Demurrage שנמנעו</li><li>ימים לסגירת התאמת חשבונית</li></ul></div>
-            <div class="mini need"><h5>מה נצטרך מכם</h5><ul><li><span class="ltr">3–5</span> משלוחים אחרונים: PO, Proforma, Packing List ו-Tech Pack</li><li>גישת Read-Only בלבד</li></ul></div>
+            <div class="mini"><h5>איפה הערך המרכזי</h5><ul><li>פערי מחיר וכמות שנתפסים כשעוד יש מנוף מול הספק</li><li>₪ Demurrage ועיכובי שחרור שנמנעים</li><li>הרצה על משלוחי עבר מראה כמה כסף כבר דלף</li></ul></div>
+            <div class="mini need"><h5>מה נדרש כדי שזה יעבוד בפועל</h5><ul><li>גרסה מאושרת ומתוארכת של כל Tech Pack</li><li>מסמכי משלוח (PO, Proforma, Packing List) זמינים לפני העמסה</li><li>כללי סיווג ותיוג שמתוחזקים יחד עם עמיל המכס</li></ul></div>
           </div>
         </div>
       </article>
@@ -1015,19 +981,18 @@ footer b{color:var(--ink-2);font-family:var(--head)}
       <article class="card uc-panel" role="tabpanel" id="uc-5" aria-labelledby="tab-5">
         <div class="uc-top">
           <div>
-            <span class="stage-chip">Use Case 5 · בעונה, בשטח</span>
+            <span class="stage-chip">כיוון 5 · בעונה, בשטח</span>
             <h3>לולאת השטח לקניינות<span class="en-title ltr">Store-to-Buyer Intelligence Loop</span></h3>
             <p class="promise">80 מנהלות סניף יודעות למה דגם לא זז — שבועות לפני שה-ERP יודע.</p>
           </div>
-          <button class="btn btn-sol" type="button" data-pick="5">לבחור לפיילוט ←</button>
         </div>
         <div class="ps">
           <div class="box pn"><h4>הכאב היום</h4><p>מנהלות הסניפים שומעות מלקוחות כל יום: "השרוול צר במידה 46", "מחפשות כותנה ולא פוליאסטר", "אין 44 כבר שבועיים". המידע הזה שווה זהב לקניינות ולמעצבת הראשית — והוא מת בקבוצות וואטסאפ ובשיחות טלפון.</p></div>
-          <div class="box sl"><h4>הפתרון</h4><p>סוכן שקולט הודעות קוליות וטקסט מהשטח — בעברית, כמו שמדברים — מתמלל ומקבץ תובנות לפי דגם, אזור, מידה (<span class="ltr">38–52</span>) ונושא: גזרה, בד, צבע או חוסר מלאי. הכל מוצלב מול נתוני המכירה והמלאי, ומוזן כתקציר שבועי ממוקד למעצבת הראשית ולקניינות.</p></div>
+          <div class="box sl"><h4>כיוון הפתרון</h4><p>סוכן שקולט הודעות קוליות וטקסט מהשטח — בעברית, כמו שמדברים — מתמלל ומקבץ תובנות לפי דגם, אזור, מידה (<span class="ltr">38–52</span>) ונושא: גזרה, בד, צבע או חוסר מלאי. הכל מוצלב מול נתוני המכירה והמלאי, ומוזן כתקציר שבועי ממוקד למעצבת הראשית ולקניינות.</p></div>
         </div>
         <div class="sub-h">לפני ← אחרי</div>
         <div class="ba">
-          <div class="h b">היום</div><div class="h a">עם הסוכן</div>
+          <div class="h b">היום</div><div class="h a">עם סוכן AI</div>
           <div class="c b">"שמעתי מכמה סניפים ש..."</div><div class="c a">23 אזכורים מ-14 סניפים, לפי דגם ומידה</div>
           <div class="c b">Sell-Through נמוך = "הדגם לא טוב"</div><div class="c a">הבחנה בין בעיית גזרה, בעיית בד וחוסר מלאי במידה</div>
           <div class="c b">התגובה מגיעה רק בעונה הבאה</div><div class="c a">תיקון Tech Pack לריאורדר — כבר העונה</div>
@@ -1056,8 +1021,8 @@ footer b{color:var(--ink-2);font-family:var(--head)}
             </div>
           </div>
           <div class="side-stack">
-            <div class="mini"><h5>מה נמדוד בפיילוט</h5><ul><li>תובנות שתועדו והובילו לפעולה</li><li>זמן מאות בשטח עד החלטה בקניינות</li><li>₪ Markdown שנמנע ומכירות שהוצלו בהעברות</li></ul></div>
-            <div class="mini need"><h5>מה נצטרך מכם</h5><ul><li><span class="ltr">5–10</span> סניפים מובילים ומספר וואטסאפ ייעודי</li><li>נתוני מכירה ומלאי שבועיים (Read-Only)</li></ul></div>
+            <div class="mini"><h5>איפה הערך המרכזי</h5><ul><li>קיצור הזמן מאות בשטח עד החלטה בקניינות</li><li>הפרדה בין "אין ביקוש" ל"אין מלאי"</li><li>₪ Markdown שנמנע ומכירות שהוצלו בהעברות</li></ul></div>
+            <div class="mini need"><h5>מה נדרש כדי שזה יעבוד בפועל</h5><ul><li>ערוץ פשוט למנהלות הסניפים — בלי אפליקציה חדשה</li><li>נתוני מכירה ומלאי שבועיים ברמת מידה × סניף</li><li>לולאת משוב: מנהלות שרואות שהתובנה שלהן הובילה לפעולה</li></ul></div>
           </div>
         </div>
       </article>
@@ -1070,23 +1035,23 @@ footer b{color:var(--ink-2);font-family:var(--head)}
   <div class="wrap">
     <div class="part-head">
       <div class="part-no">04</div>
-      <div class="kicker">חלק 4 · איך עובדים</div>
-      <h2>עקרונות העבודה שלנו ומסלול ה-Design Partner</h2>
+      <div class="kicker">חלק 4 · עקרונות יישום</div>
+      <h2>עקרונות מפתח ליישום: למה 90% נכשלים ואיך עושים את זה נכון</h2>
     </div>
-    <p class="lead">שלושה עקרונות שנולדו בדיוק מהסיבות שבגללן רוב פיילוטי ה-AI באופנה נכשלים.</p>
+    <p class="lead">שלוש מסקנות שחוזרות שוב ושוב בניתוח כשלי הטמעה של מערכות <span class="ltr">PLM / ERP / AI</span> ברשתות <span class="ltr">Mid-Market</span>. הן נכונות לכל אחד מחמשת הכיוונים — ובלעדיהן גם האלגוריתם הטוב ביותר יהפוך ל-Shelfware.</p>
 
     <div class="principles">
       <div class="card pr">
         <div class="ic">⇥</div>
         <div class="en-t ltr">Embed, Don't Add</div>
         <h3>נכנסים לתוך העבודה, לא מוסיפים עליה</h3>
-        <p>עובדים בתוך המייל, הוואטסאפ והאקסל. אפס פורטלים חדשים לספקים, אפס החלפת ERP — Priority / Comax נשארים מקור האמת.</p>
+        <p>פתרונות שמחזיקים מעמד עובדים בתוך המייל, הוואטסאפ והאקסל הקיימים. כל פורטל חדש לספקים נשאר ריק, וכל פרויקט החלפת ERP נמשך שנים — לכן Priority / Comax צריכים להישאר מקור האמת.</p>
       </div>
       <div class="card pr">
         <div class="ic">⚖</div>
         <div class="en-t ltr">Hybrid Architecture</div>
         <h3>אפס הזיות במספרים</h3>
-        <p>כל חישוב — מחיר, Landed Cost, כמויות ומידות — נעשה בקוד Python דטרמיניסטי שניתן לשחזר ולבקר. ה-AI עושה את מה שהוא טוב בו: קורא PDF, תמונות, הודעות קוליות ושיחות.</p>
+        <p>כל חישוב — מחיר, Landed Cost, כמויות ומידות — צריך להיעשות בקוד Python דטרמיניסטי שניתן לשחזר ולבקר. מודל השפה עושה את מה שהוא טוב בו: קורא PDF, תמונות, הודעות קוליות ושיחות.</p>
         <div class="arch">
           <div><span class="who-tag w-ai">AI</span>פיענוח מסמכים, תמונות ותקשורת</div>
           <div><span class="who-tag w-py">Python</span>חישובים, הצלבות ואופטימיזציה</div>
@@ -1097,63 +1062,24 @@ footer b{color:var(--ink-2);font-family:var(--head)}
         <div class="ic">✓</div>
         <div class="en-t ltr">Human-in-the-Loop</div>
         <h3>הקניין תמיד מאשר</h3>
-        <p>שום הודעה לא יוצאת לספק ושום שינוי לא נכתב ל-ERP בלי אישור. כל המלצה מגיעה עם נימוק, חישוב ומקור — לא קופסה שחורה.</p>
+        <p>שום הודעה לא צריכה לצאת לספק ושום שינוי לא צריך להיכתב ל-ERP בלי אישור אדם. המלצה בלי נימוק, חישוב ומקור — מחזירה את הקניינית לאקסל תוך חודש.</p>
       </div>
     </div>
-    <div class="secure"><b>אבטחה ופרטיות:</b><span>גישת Read-Only בלבד בפיילוט</span><span>NDA לפני הקובץ הראשון</span><span>מחיקת הנתונים בסיום, לפי בקשתכם</span></div>
-
-    <div class="card pilot" id="pilot">
-      <div class="pilot-head">
-        <div>
-          <h3>מסלול פיילוט של 4 שבועות — בלי סיכון</h3>
-          <p>בוחרים Use Case <strong>אחד</strong> מתוך החמישה, מגדירים יחד מדד הצלחה בשקלים, ומקבלים החלטה מבוססת נתונים בסוף שבוע 4.</p>
-        </div>
-      </div>
-      <div class="picker" role="group" aria-label="בחירת Use Case לפיילוט">
-        <span class="lbl">הציגו את המסלול עבור:</span>
-        <button class="pick" type="button" data-pick="1" aria-pressed="false">1 · מוח קנייה</button>
-        <button class="pick" type="button" data-pick="2" aria-pressed="false">2 · עלות נחתת</button>
-        <button class="pick" type="button" data-pick="3" aria-pressed="true">3 · רודף הספקים</button>
-        <button class="pick" type="button" data-pick="4" aria-pressed="false">4 · מגן טרום-העמסה</button>
-        <button class="pick" type="button" data-pick="5" aria-pressed="false">5 · לולאת השטח</button>
-      </div>
-      <div class="track" aria-hidden="true"><i></i><i></i><i></i></div>
-      <div class="weeks">
-        <div class="wk">
-          <span class="when">שבוע 1</span>
-          <h4>הגדרה (Read-Only)</h4>
-          <p>Owner אחד מצדכם, <span class="ltr">1–2</span> קבצים או הזמנות אמיתיות, ומדד הצלחה מוסכם בשקלים מול Baseline.</p>
-          <div class="spec"><b>בפועל</b><span id="w1">רשימת <span class="ltr">20–40</span> POs פתוחים ואנשי הקשר בספקים; הגדרת אבני דרך לכל PO.</span></div>
-        </div>
-        <div class="wk">
-          <span class="when">שבועות <span class="ltr">2–3</span></span>
-          <h4>הרצה אמיתית</h4>
-          <p>הסוכן עובד על הדאטה והתקשורת האמיתיים שלכם. אתם רואים כל פלט, מאשרים כל פעולה ונותנים משוב — ואנחנו מכיילים תוך כדי.</p>
-          <div class="spec"><b>בפועל</b><span id="w23">הסוכן מנסח פניות לספקים (באישור המתאמת), עוקב אחרי תשובות ומתריע על חריגות מול חלון החג.</span></div>
-        </div>
-        <div class="wk w4">
-          <span class="when">שבוע 4</span>
-          <h4>מדידת ROI והחלטה</h4>
-          <p>דו"ח ROI בשקלים מול ה-Baseline, משוב מהצוות, והחלטה משותפת: להרחיב, לשנות או לעצור.</p>
-          <div class="spec"><b>מה נמדוד</b><span id="w4">שעות שנחסכו · ימי התרעה מוקדמת · ₪ שילוח אווירי שנמנע.</span></div>
-        </div>
-      </div>
-      <div class="give">
-        <div class="mini need"><h5>מה נבקש מכם</h5><ul><li>Owner אחד (קניינית בכירה / מנהל יבוא) — כ-30 דקות בשבוע</li><li><span class="ltr">1–2</span> קבצים או הזמנות אמיתיות, בגישת Read-Only</li><li>משוב כן — במיוחד כשמשהו לא עובד</li></ul></div>
-        <div class="mini"><h5>מה תקבלו</h5><ul><li>פתרון שמותאם לתהליכים שלכם — לא תבנית גנרית</li><li>מדידת ROI בשקלים מול Baseline אמיתי</li><li>השפעה ישירה על המוצר כ-Design Partner ראשון, ותנאים מועדפים בהמשך</li><li>בלי התחייבות להמשך: אם אין ערך מוכח — נפרדים כידידים</li></ul></div>
-      </div>
-    </div>
+    <div class="secure"><b>תנאי פתיחה שחוזרים בהטמעות שהצליחו:</b><span>מתחילים בגישת Read-Only</span><span>מדד הצלחה בשקלים מול Baseline — לפני שמתחילים</span><span>כיוון אחד ממוקד לפני הרחבה</span></div>
 
     <div class="closing">
-      <div>
-        <h2>שאלה אחת לשיחה הבאה:</h2>
-        <p>איזה מחמשת המקרים עולה לכם הכי הרבה כסף היום? נשמח לשבת 45 דקות עם הקניינות ומנהל/ת היבוא, לעבור על הזמנה אמיתית אחת, ולבחור יחד את נקודת הפתיחה.</p>
+      <div class="cl-intro">
+        <div class="cl-k">להמשך הבדיקה</div>
+        <h2>שאלות פתוחות לשיחה ולבדיקה מול השטח</h2>
+        <p>המחקר נשען על מקורות פומביים ועל דפוסים שחוזרים בענף — לא על היכרות מבפנים. הדרך היחידה לדעת מה מזה נכון, ומה סדר העדיפויות האמיתי, היא לשמוע ממי שעושה את העבודה כל יום. אין כאן תשובות נכונות או לא נכונות.</p>
       </div>
-      <div class="sel" aria-live="polite">
-        <small>נקודת הפתיחה שנבחרה</small>
-        <b id="selName">Use Case 3 · רודף הספקים</b>
-        <span id="selWhy">הדרך המהירה ביותר להראות ROI: שעות מתאם ושילוח אווירי שנחסכו — כבר בעונת פסח.</span>
-      </div>
+      <ol class="qs">
+        <li><b>צוואר הבקבוק</b><span>איפה היום מרגישים את צוואר הבקבוק הכי חזק — בין ספקים, שילוח ומכס, או בין מלאי, מידות וסניפים?</span></li>
+        <li><b>העבודה היומיומית</b><span>איזה חלק מהעבודה באקסל ובוואטסאפ הכי מתיש — ואיזה הכי מסוכן כשמשהו מתפספס בו?</span></li>
+        <li><b>מה כבר נוסה</b><span>מה ניסו בעבר — מערכת, כלי, אוטומציה או יועץ — ולא תפס? ומה הייתה הסיבה האמיתית?</span></li>
+        <li><b>איך מגלים</b><span>כשמשלוח מתעכב או חשבונית לא תואמת ל-PO, איך זה מתגלה היום — ובאיזה שלב?</span></li>
+        <li><b>מה נשמע מנותק</b><span>מתוך חמשת הכיוונים, מה נשמע רלוונטי למציאות — ומה נשמע מנותק ממנה לגמרי?</span></li>
+      </ol>
     </div>
   </div>
 </section>
@@ -1161,9 +1087,9 @@ footer b{color:var(--ink-2);font-family:var(--head)}
 
 <footer>
   <div class="wrap">
-    <div><b>מקורות:</b> McKinsey &amp; Company × The Business of Fashion, <span class="ltr">The State of Fashion 2025</span> ו-<span class="ltr">2026</span> (ימי מלאי, עקומות מידות, שיבושי סחר, עלויות סורסינג); ניתוח כשלי הטמעה של מערכות PLM / ERP / AI ברשתות Mid-Market; מיפוי תפעולי ורגולטורי של יבוא אופנה לישראל.</div>
-    <div><b>הערות:</b> כל הדוגמאות המספריות בכרטיסי ה-Use Cases (ספקים, מחירים, הזמנות, סניפים והודעות) הן להמחשה בלבד. תאריכי החגים מציינים ערב חג. פרופיל הרשת מבוסס על מידע ציבורי ועל רשתות דומות, ויעודכן בשיחה המשותפת.</div>
-    <div>RetailOps AI · Design Partner Brief · דצמבר 2026 · טיוטה לשיחה</div>
+    <div><b>מקורות:</b> McKinsey &amp; Company × The Business of Fashion, <span class="ltr">The State of Fashion 2025</span> ו-<span class="ltr">2026</span> (ימי מלאי, עקומות מידות, שיבושי סחר, עלויות סורסינג); ניתוח כשלי הטמעה של מערכות <span class="ltr">PLM / ERP / AI</span> ברשתות <span class="ltr">Mid-Market</span>; מיפוי תפעולי ורגולטורי של יבוא אופנה לישראל.</div>
+    <div><b>הערות:</b> כל הדוגמאות המספריות בכרטיסי כיווני הפתרון (ספקים, מחירים, הזמנות, סניפים והודעות) הן להמחשה בלבד. תאריכי החגים מציינים ערב חג. פרופיל הרשת מבוסס על מידע ציבורי ועל רשתות דומות, ועשוי שלא לשקף את המצב בפועל.</div>
+    <div>מחקר עומק · רכש וקניינות בקמעונאות אופנה בישראל · דצמבר 2026</div>
   </div>
 </footer>
 
@@ -1201,52 +1127,6 @@ footer b{color:var(--ink-2);font-family:var(--head)}
     b.addEventListener('click', function(){
       show(b.getAttribute('data-go'));
       document.getElementById('part3').scrollIntoView({behavior:'smooth'});
-    });
-  });
-
-  // Pilot track per use case
-  var plan = {
-    1:{name:'Use Case 1 · מוח קנייה ויזואלי',
-       w1:'ייצוא קטלוג ותמונות של עונה אחת (כ-\u2066300–400\u2069 דגמים); מנסחים יחד 10 שאלות קנייה אמיתיות.',
-       w23:'תיוג אוטומטי ואימות מדגמי מול הקניינות; מענה על שאלות הקנייה לקראת העונה הבאה.',
-       w4:'דיוק תיוג · זמן לתשובה · השפעה צפויה על עקומת המידות.',
-       why:'פותר את סיבת הכישלון מס\' 1 של AI באופנה — ובונה את שכבת הדאטה הנקייה שכל השאר נשען עליה.'},
-    2:{name:'Use Case 2 · קניין-שותף לעלות נחתת',
-       w1:'\u20665–10\u2069 הצעות מחיר אמיתיות מהעונה, והנחות ההובלה, המכס והמימון שלכם.',
-       w23:'נרמול אוטומטי של כל הצעה חדשה שנכנסת; טבלת Landed Cost לכל החלטת סורסינג פתוחה.',
-       w4:'₪ ליחידה בין בחירה לפי FOB לבחירה לפי Landed · שעות השוואה שנחסכו.',
-       why:'ROI ישיר בכל החלטת ספק — בדיוק כשמחליפים ספקים אחרי טורקיה.'},
-    3:{name:'Use Case 3 · רודף הספקים',
-       w1:'רשימת \u206620–40\u2069 POs פתוחים ואנשי הקשר בספקים; הגדרת אבני דרך לכל PO.',
-       w23:'הסוכן מנסח פניות לספקים (באישור המתאמת), עוקב אחרי תשובות ומתריע על חריגות מול חלון החג.',
-       w4:'שעות שנחסכו · ימי התרעה מוקדמת · ₪ שילוח אווירי שנמנע.',
-       why:'הדרך המהירה ביותר להראות ROI: שעות מתאם ושילוח אווירי שנחסכו — כבר בעונת פסח.'},
-    4:{name:'Use Case 4 · מגן טרום-העמסה',
-       w1:'\u20663–5\u2069 משלוחים אחרונים: PO, Proforma, Packing List ו-Tech Pack.',
-       w23:'ביקורת טרום-העמסה על כל משלוח שיוצא בתקופה, והרצה רטרואקטיבית על משלוחי העבר.',
-       w4:'חריגות שנתפסו · ₪ פערי מחיר ו-Demurrage שנמנעו · ימים לסגירת חשבונית.',
-       why:'ההרצה הרטרואקטיבית לבדה מראה כמה כסף כבר דלף — עוד לפני המשלוח הבא.'},
-    5:{name:'Use Case 5 · לולאת השטח לקניינות',
-       w1:'\u20665–10\u2069 סניפים מובילים ומספר וואטסאפ ייעודי; הדרכה של 10 דקות למנהלות.',
-       w23:'קליטה, תמלול וקיבוץ תובנות; תקציר שבועי לקניינות ולמעצבת הראשית.',
-       w4:'תובנות שהובילו לפעולה · ₪ העברות ו-Markdown שנמנע.',
-       why:'הכי קל להתחיל — ונותן לקניינות קול מהשטח כבר מהשבוע השני.'}
-  };
-  var picks = Array.prototype.slice.call(document.querySelectorAll('.pick'));
-  function setPlan(n){
-    var p = plan[n]; if (!p) return;
-    document.getElementById('w1').textContent = p.w1;
-    document.getElementById('w23').textContent = p.w23;
-    document.getElementById('w4').textContent = p.w4;
-    document.getElementById('selName').textContent = p.name;
-    document.getElementById('selWhy').textContent = p.why;
-    picks.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-pick') === String(n) ? 'true' : 'false'); });
-  }
-  Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function(b){
-    b.addEventListener('click', function(){
-      var n = b.getAttribute('data-pick');
-      setPlan(n);
-      if (!b.classList.contains('pick')) document.getElementById('pilot').scrollIntoView({behavior:'smooth'});
     });
   });
 
